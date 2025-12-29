@@ -37,8 +37,6 @@ enum class Operation {
     Plus, Times, Minus, Division, Invalid
 };
 
-// This example blinks the Pico LED when the BOOTSEL button is pressed.
-//
 // Picoboard has a button attached to the flash CS pin, which the bootrom
 // checks, and jumps straight to the USB bootcode if the button is pressed
 // (pulling flash CS low). We can check this pin in by jumping to some code in
@@ -215,7 +213,7 @@ int main() {
         }
 
         for (int i = 0; i > result; i--) {
-            BlinkOnce(200);
+            BlinkOnce(250);
         }
     }
     return 0;
